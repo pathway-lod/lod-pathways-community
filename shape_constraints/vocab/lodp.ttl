@@ -7,16 +7,23 @@
 # The class hierarchy matters for validation: the shapes target lodp:Claim and lodp:Run, and
 # validate.py passes this file to the validator so that subclasses are found.
 
-@prefix lodp: <https://example.org/lod-pathways/pilot/> .
-@prefix owl:  <http://www.w3.org/2002/07/owl#> .
-@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
-@prefix prov: <http://www.w3.org/ns/prov#> .
-@prefix sio:  <http://semanticscience.org/resource/> .
-@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix lodp:    <https://example.org/lod-pathways/pilot/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix sio:     <http://semanticscience.org/resource/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
 
+# The title, description and license are required by the ROBOT quality report
+# (missing_ontology_title, missing_ontology_description and missing_ontology_license are
+# ERROR-level checks of its default profile, so .github/workflows/robot-checks.yml fails without them).
 <https://example.org/lod-pathways/pilot/> a owl:Ontology ;
-    rdfs:label "LOD-pathways placeholder vocabulary (draft)" .
+    rdfs:label "LOD-pathways placeholder vocabulary (draft)" ;
+    dcterms:title "LOD-pathways placeholder vocabulary (draft)" ;
+    dcterms:description "Placeholder terms for the minimum information specification of multi-omics evidence for plant specialized metabolic pathway reconstruction. The terms are used by the SHACL shapes and the pilot data of pathway-lod/lod-pathways-community, where no term of an existing ontology covers a requirement of specification/ontology_terms.csv. Every term is a draft: the namespace is a placeholder until a permanent one is declared, and each term is a candidate either for replacement by a term of an existing ontology or for a request to one (action local_term or request_term in the term table)." ;
+    dcterms:license <https://spdx.org/licenses/MIT> .
 
 # ---------------------------------------------------------------------------
 # Classes
