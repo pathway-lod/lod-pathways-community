@@ -9,3 +9,7 @@
 
 # macOS
 .DS_Store
+
+# Python build artefacts
+__pycache__/
+*.pyc
