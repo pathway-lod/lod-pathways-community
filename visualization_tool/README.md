@@ -75,7 +75,7 @@ The header has no profile chooser and no "slide layout" checkbox (removed 2026-1
   its cards beside the ring. Experimental: it checks whether Cytoscape.js is fast enough for thousands of claims
   (see docs/decisions.md D21-D22). Default layout since 2026-11-11: the **PlantMetWiki map** (`?layout=kg`): a fixed
   ring of PlantMetWiki groups and pathways that lights up where the file's claims land, claims around it in blocks
-  per group, ribbons between them; `?layout=ring` is the earlier anchor ring (D25). The page opens on all four pilots
+  per group, ribbons between them; `?layout=ring` is the earlier anchor ring (D25). The page opens on all five pilots
   (`all_pilots.ttl`); the header has no Layout menu (removed 2026-11-12, D39), the ring is only reachable by URL.
   **Score…** (D36): colour the claims by a score defined in `public/profiles/lod-pathways-draft.scores.csv` and
   select the top N (open them as cards); `?score=<CURIE>&top=N` opens it directly.
@@ -94,7 +94,7 @@ named graphs, validates with the repository's SHACL shapes and vocabulary (pysha
 | `data/slide25/plantmetwiki.ttl` | PlantMetWiki RDF (CONSTRUCT on the endpoint, 2026-11-10); raw response in `raw_pmw.ttl` |
 | `data/slide25/proposal.ttl` | the dashed/grey parts of slide 25, written as RDF; modelling choices marked `CHOICE` |
 
-Example datasets (`public/data/datasets.json`): all four pilots as one plain Turtle file (`all_pilots.ttl`, 4,884
+Example datasets (`public/data/datasets.json`): all five pilots as one plain Turtle file (`all_pilots.ttl`, 5,498
 claims, no report; the default of both pages) and the repo's sample graph (all four use cases, with SHACL report).
 Slide 25 (`slide25.nq`) is not in the menu since 2026-11-13 (D41) but still opens with `?data=slide25.nq`. Other files can be opened with "Open Turtle file" (Turtle; N-Quads, TriG, N-Triples work too).
 

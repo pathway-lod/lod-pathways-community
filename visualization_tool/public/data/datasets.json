@@ -1,4 +1,4 @@
 [
-  { "file": "all_pilots.ttl", "label": "All four pilots (4,884 claims, 4.4 MB; no report: try Run SHACL validation)" },
+  { "file": "all_pilots.ttl", "label": "All five pilots (5,498 claims, 5.5 MB; no report: try Run SHACL validation)" },
   { "file": "sample_evidence_graph.nq", "label": "Sample graph: one claim of each use case" }
 ]

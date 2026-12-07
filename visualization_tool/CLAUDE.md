@@ -56,7 +56,7 @@ After any change to the global view (`global.html`, `src/Global.jsx`, `src/globa
 
 | Query (`--page global.html`) | Why |
 |---|---|
-| `data=all_pilots.ttl` | the default page: PlantMetWiki map with all 4,884 pilot claims, blocks, ribbons |
+| `data=all_pilots.ttl` | the default page: PlantMetWiki map with all 5,498 pilot claims, blocks, ribbons |
 | `data=all_pilots.ttl&focus=https://example.org/lod-pathways/pilot/annotation_MTBLS14270_pos_741_GMMLNKINDDUDCF` | claim panel: cards with a PlantMetWiki stub (D37) and the "Shares with other claims" bar |
 | `data=all_pilots.ttl&pick=node:https://identifiers.org/inchikey/CJXMVKYNVIGQBS-OWOJBTEDSA-N` | a shared-node pick: 22 claims listed and shown as a grid of cards in the panel (D38) |
 | `data=all_pilots.ttl&score=lodp:dreamsSimilarity&top=50` | Score panel: histogram, top 50, blue dots on the map (D36) |
@@ -67,7 +67,7 @@ the two pages (IndexedDB) needs clicks, which screenshot.mjs cannot do: check it
 
 `npm run shot -- shots/ "<query1>" "<query2>" ...` writes one PNG per query into `shots/` (git-ignored).
 
-The Data menu (`public/data/datasets.json`, shared by both pages) has all four pilots as plain Turtle (`all_pilots.ttl`,
+The Data menu (`public/data/datasets.json`, shared by both pages) has all five pilots as plain Turtle (`all_pilots.ttl`,
 made by `tools/rebuild_bundles.sh`, no SHACL report; the default of both pages) and the sample graph (D32, D41).
 `slide25.nq` is no longer in the menu but stays in `public/data/` for the checks above (`data=slide25.nq`). Big files
 (more than 60 subjects) open on their first claim; `data=all_pilots.ttl` is the big-file test. Other files: bundle

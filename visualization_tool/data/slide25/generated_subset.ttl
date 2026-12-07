@@ -22,7 +22,10 @@ lodp:annotation_MTBLS14270_neg_589_QQGLQYQXUKHWPX a lodp:MetaboliteAnnotation ;
         <https://identifiers.org/inchikey/QQGLQYQXUKHWPX-RFEZBLSLSA-M> ;
     lodp:anchorTier "structure_match" ;
     lodp:anchoredToMetabolite <https://identifiers.org/inchikey/QQGLQYQXUKHWPX-RFEZBLSLSA-M> ;
+    lodp:candidateMetabolite <https://identifiers.org/inchikey/QQGLQYQXUKHWPX-RFEZBLSLSA-M> ;
+    lodp:connectivityKey "QQGLQYQXUKHWPX" ;
     lodp:feature lodp:feature_MTBLS14270_neg_589 ;
+    lodp:identityStatus "unresolved" ;
     lodp:matchLevel "connectivity" .
 
 lodp:run_sirius a lodp:AnnotationToolRun ;

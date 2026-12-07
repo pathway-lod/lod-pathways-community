@@ -145,7 +145,7 @@
     "req_id": "COM-08",
     "role": "local",
     "action": "local_term",
-    "decision": "proposed",
+    "decision": "rejected",
     "coverage": "none"
    }
   ]
@@ -178,7 +178,7 @@
     "req_id": "COM-09",
     "role": "local",
     "action": "local_term",
-    "decision": "proposed",
+    "decision": "rejected",
     "coverage": "none"
    }
   ]
@@ -191,7 +191,7 @@
     "req_id": "COM-10",
     "role": "local",
     "action": "local_term",
-    "decision": "proposed",
+    "decision": "rejected",
     "coverage": "none"
    }
   ]
@@ -570,7 +570,7 @@
     "req_id": "BGC-13",
     "role": "local",
     "action": "local_term",
-    "decision": "proposed",
+    "decision": "rejected",
     "coverage": "none"
    }
   ]
@@ -583,7 +583,7 @@
     "req_id": "BGC-14",
     "role": "local",
     "action": "local_term",
-    "decision": "proposed",
+    "decision": "rejected",
     "coverage": "none"
    }
   ]
@@ -596,7 +596,7 @@
     "req_id": "BGC-14",
     "role": "local",
     "action": "local_term",
-    "decision": "proposed",
+    "decision": "rejected",
     "coverage": "none"
    }
   ]
@@ -792,7 +792,7 @@
     "req_id": "MET-08",
     "role": "local",
     "action": "local_term",
-    "decision": "open",
+    "decision": "rejected",
     "coverage": "none"
    }
   ]
@@ -1336,7 +1336,7 @@
     "req_id": "PO-12",
     "role": "local",
     "action": "local_term",
-    "decision": "proposed",
+    "decision": "rejected",
     "coverage": "none"
    }
   ]
@@ -1349,7 +1349,7 @@
     "req_id": "PO-12",
     "role": "local",
     "action": "local_term",
-    "decision": "proposed",
+    "decision": "rejected",
     "coverage": "none"
    }
   ]
@@ -1362,7 +1362,7 @@
     "req_id": "PO-12",
     "role": "local",
     "action": "local_term",
-    "decision": "proposed",
+    "decision": "rejected",
     "coverage": "none"
    }
   ]
@@ -2195,8 +2195,208 @@
     "req_id": "MET-31",
     "role": "local",
     "action": "local_term",
-    "decision": "proposed",
+    "decision": "rejected",
     "coverage": "none"
+   }
+  ]
+ },
+ "http://purl.obolibrary.org/obo/PO_0009012": {
+  "curie": "PO:0009012",
+  "label": "plant structure development stage",
+  "rows": [
+   {
+    "req_id": "TX-23",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "exact"
+   },
+   {
+    "req_id": "MET-32",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "exact"
+   }
+  ]
+ },
+ "http://purl.obolibrary.org/obo/PECO_0007078": {
+  "curie": "PECO:0007078",
+  "label": "light quantity exposure",
+  "rows": [
+   {
+    "req_id": "TX-24",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "partial"
+   },
+   {
+    "req_id": "MET-33",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "partial"
+   }
+  ]
+ },
+ "http://purl.obolibrary.org/obo/PECO_0007224": {
+  "curie": "PECO:0007224",
+  "label": "light intensity exposure",
+  "rows": [
+   {
+    "req_id": "TX-24",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "partial"
+   },
+   {
+    "req_id": "MET-33",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "partial"
+   }
+  ]
+ },
+ "http://purl.obolibrary.org/obo/PECO_0007175": {
+  "curie": "PECO:0007175",
+  "label": "temperature exposure",
+  "rows": [
+   {
+    "req_id": "TX-24",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "partial"
+   },
+   {
+    "req_id": "MET-33",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "partial"
+   }
+  ]
+ },
+ "http://purl.obolibrary.org/obo/ENVO_09200001": {
+  "curie": "ENVO:09200001",
+  "label": "temperature of air",
+  "rows": [
+   {
+    "req_id": "TX-24",
+    "role": "alternative",
+    "action": "review",
+    "decision": "open",
+    "coverage": "partial"
+   },
+   {
+    "req_id": "MET-33",
+    "role": "alternative",
+    "action": "review",
+    "decision": "open",
+    "coverage": "partial"
+   }
+  ]
+ },
+ "http://purl.obolibrary.org/obo/PECO_0007197": {
+  "curie": "PECO:0007197",
+  "label": "humidity exposure",
+  "rows": [
+   {
+    "req_id": "TX-24",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "partial"
+   },
+   {
+    "req_id": "MET-33",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "partial"
+   }
+  ]
+ },
+ "http://purl.obolibrary.org/obo/AGRO_00000637": {
+  "curie": "AGRO:00000637",
+  "label": "relative humidity",
+  "rows": [
+   {
+    "req_id": "TX-24",
+    "role": "alternative",
+    "action": "review",
+    "decision": "open",
+    "coverage": "partial"
+   },
+   {
+    "req_id": "MET-33",
+    "role": "alternative",
+    "action": "review",
+    "decision": "open",
+    "coverage": "partial"
+   }
+  ]
+ },
+ "http://purl.obolibrary.org/obo/PECO_0007269": {
+  "curie": "PECO:0007269",
+  "label": "growth chamber study",
+  "rows": [
+   {
+    "req_id": "TX-24",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "partial"
+   },
+   {
+    "req_id": "MET-33",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "partial"
+   }
+  ]
+ },
+ "http://purl.obolibrary.org/obo/PECO_0007248": {
+  "curie": "PECO:0007248",
+  "label": "greenhouse study",
+  "rows": [
+   {
+    "req_id": "TX-24",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "partial"
+   },
+   {
+    "req_id": "MET-33",
+    "role": "primary",
+    "action": "reuse",
+    "decision": "proposed",
+    "coverage": "partial"
+   }
+  ]
+ },
+ "http://purl.obolibrary.org/obo/AGRO_00000363": {
+  "curie": "AGRO:00000363",
+  "label": "greenhouse",
+  "rows": [
+   {
+    "req_id": "TX-24",
+    "role": "alternative",
+    "action": "review",
+    "decision": "open",
+    "coverage": "partial"
+   },
+   {
+    "req_id": "MET-33",
+    "role": "alternative",
+    "action": "review",
+    "decision": "open",
+    "coverage": "partial"
    }
   ]
  }
