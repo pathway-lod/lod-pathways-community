@@ -1,5 +1,7 @@
 # BioHackathon Project 3: Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism
 
+[![DOI](https://zenodo.org/badge/github/1078768450.svg)](https://doi.org/10.5281/zenodo.24971431)
+
 - [Project page and abstract](https://github.com/elixir-europe/biohackathon-projects-2026/blob/main/3.md) (ELIXIR BioHackathon Europe 2026)
 - [ELIXIR BioHackathon Europe 2026](https://biohackathon-europe.org/)
 - [BioHackathon Europe 2026 preprints on BioHackrXiv](https://index.biohackrxiv.org/tag/BioHackEU26) (a possible place to archive this work)
@@ -153,6 +155,14 @@ Open the [dashboard](https://pathway-lod.github.io/lod-pathways-community/), fin
 - [FAIR Data Fund use case: Catalyzing plant natural product discovery with a community-driven knowledge base](https://community.data.4tu.nl/2025/11/04/fair-data-fund-use-case-catalyzing-plant-natural-product-discovery-with-a-community-driven-knowledge-base/)
 - PlantMetWiki: [preprint](https://www.biorxiv.org/content/10.64898/2026.07.22.733699v1) and [SPARQL endpoint](https://plantmetwiki.bioinformatics.nl/sparql)
 - Targeted Brainstorming - 14 October: [Google doc notes](https://docs.google.com/document/d/15J9CHluMGA2IqFc5C-PF6YFRhbDHEHFe0tTbf9sYd4U/edit?tab=t.0)
+
+## Citation
+
+If you use this repository, please cite the archived code:
+
+> Elena Del Pup, Martin Engst, Sajal Paudyal, Niccolò Bianchi, Denise Slenter, Sebastian Beier, Anastasiia Okhtienko, & Anshika Chowdhary. (2026). pathway-lod/lod-pathways-community: 1.0.0 (Version 1.0.0) [Computer software]. Zenodo. <https://doi.org/10.5281/zenodo.24971432>
+
+The DOI badge at the top of this file resolves to the concept DOI (<https://doi.org/10.5281/zenodo.24971431>), which always points at the latest version.
 
 ## Funding
 This project was initially funded by the FAIR Data Fund 2025 of 4TU.ResearchData to EDP, and subsequently by the EPS Graduate School (2026 Travel Fellowship to EDP) and the University Fund Wageningen (2026 Travel Fellowship to EDP). The ELIXIR BioHackathon Europe 2026 accepted the work as Project 3 and funded the stay of two of its co-leaders.
