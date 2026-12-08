@@ -21,9 +21,13 @@ permissions:
   pages: write
   id-token: write
 
+# Only the newest commit on main needs to be published, so a new run cancels an older one that is still
+# building or deploying. With cancel-in-progress: false, a burst of pushes (several merges in a few minutes)
+# lets two deployments of the github-pages environment overlap, and GitHub then fails the older one in
+# actions/deploy-pages even though every build step passed (run 47840469044, 7 December 2026).
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   deploy:
